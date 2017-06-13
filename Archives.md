@@ -1,5 +1,5 @@
 # Archives
-If you archive a document/output in a Pull Request, you can link to the pull request here if that makes it easier to find old content.
+Add links to pull requests where you removed documents.
 
 | File  | Why was it archived | Link to Pull Request |
 | ------------- | ------------- |-------------------- |
