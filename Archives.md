@@ -1,5 +1,6 @@
 # Archives
 Add links to pull requests where you removed documents.
+Link to training [training](https://github.com/samegel/flare-for-git/pull/2)
 
 | File  | Why was it archived | Link to Pull Request |
 | ------------- | ------------- |-------------------- |
